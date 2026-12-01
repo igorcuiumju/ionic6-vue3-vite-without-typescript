@@ -1,6 +1,5 @@
 {
-  "appId": "net.pomodorus.timer.app",
-  "appName": "pomodorus",
-  "webDir": "dist",
-  "bundledWebRuntime": false
+  "appId": "com.example.ionicvuestarter",
+  "appName": "Ionic Vue Starter",
+  "webDir": "dist"
 }

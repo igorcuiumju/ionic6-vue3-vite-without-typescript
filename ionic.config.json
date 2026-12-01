@@ -1,10 +1,7 @@
 {
-  "name": "myApp",
+  "name": "ionic-vue-capacitor-starter",
+  "type": "vue",
   "integrations": {
     "capacitor": {}
-  },
-  "type": "vue",
-  "server": {
-    "url": "http://localhost:5173/"
   }
 }

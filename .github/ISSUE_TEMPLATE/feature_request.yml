@@ -1,0 +1,13 @@
+name: Feature request
+description: Suggest a focused improvement to the starter
+body:
+  - type: textarea
+    id: use-case
+    attributes:
+      label: What developer task should this simplify?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Suggested approach
