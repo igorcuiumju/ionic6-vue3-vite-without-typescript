@@ -1,0 +1,43 @@
+import { createI18n } from 'vue-i18n';
+
+export const i18n = createI18n({
+  legacy: false,
+  locale: 'en',
+  fallbackLocale: 'en',
+  messages: {
+    en: {
+      home: 'Home',
+      native: 'Native',
+      settings: 'Settings',
+      welcome: 'Start building your app',
+      intro: 'A practical Ionic, Vue, and Capacitor foundation in JavaScript.',
+      onboarding: 'Get started',
+      restart: 'Show onboarding again',
+      theme: 'Appearance',
+      language: 'Language',
+      system: 'System',
+      light: 'Light',
+      dark: 'Dark',
+      haptic: 'Try haptic feedback',
+      webHaptic: 'Haptics are available on a device.',
+      savedError: 'Could not save your settings. Try again.',
+    },
+    ro: {
+      home: 'Acasă',
+      native: 'Nativ',
+      settings: 'Setări',
+      welcome: 'Începe să construiești aplicația',
+      intro: 'O bază practică Ionic, Vue și Capacitor în JavaScript.',
+      onboarding: 'Începe',
+      restart: 'Arată din nou introducerea',
+      theme: 'Aspect',
+      language: 'Limbă',
+      system: 'Sistem',
+      light: 'Luminos',
+      dark: 'Întunecat',
+      haptic: 'Testează vibrația',
+      webHaptic: 'Vibrația este disponibilă pe dispozitiv.',
+      savedError: 'Setările nu au putut fi salvate. Încearcă din nou.',
+    },
+  },
+});
